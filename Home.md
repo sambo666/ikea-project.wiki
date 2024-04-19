@@ -6,8 +6,9 @@ fsd
 f
 sd
 f
+```
 1. f1. f1. f1. 1. 
-2. ssdfsdfsdf
+##
 
 # o the ikea-project wiki!
 1. D-, D, D+ (Ladder D: Поле боя. Новички)
